@@ -1,0 +1,745 @@
+<!doctype html>
+<html lang="en" dir="rtl" data-bs-theme="light" class="no-js">
+
+<!-- Mirrored from https://netmakers.pl/clinova-wm/rtl/video-visit.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 23:25:50 GMT -->
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Video Visit Room | Clinova</title>
+  <meta name="description" content="Your Clinova video visit: device check, virtual waiting room, video call with chat, file sharing and visit notes.">
+  <meta name="theme-color" content="#0e7c86">
+  <!-- Optional Google reCAPTCHA v3: paste your SITE key here and the SECRET key in assets/php/recaptcha.php -->
+  <meta name="recaptcha-site-key" content="">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/apple-touch-icon.png">
+  <link rel="manifest" href="https://netmakers.pl/clinova-wm/site.webmanifest">
+  <meta name="robots" content="noindex, follow">
+  <link rel="canonical" href="https://clinova.example/video-visit.html">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Clinova">
+  <meta property="og:title" content="Video Visit Room | Clinova">
+  <meta property="og:description" content="Your Clinova video visit: device check, virtual waiting room, video call with chat, file sharing and visit notes.">
+  <meta property="og:url" content="https://clinova.example/video-visit.html">
+  <meta property="og:image" content="../../../clinova.example/assets/img/og-image.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "MedicalClinic",
+          "@id": "https://clinova.example/#clinic",
+          "name": "Clinova Medical Clinic",
+          "url": "https://clinova.example/",
+          "telephone": "+1-555-010-2040",
+          "email": "hello@clinova.example",
+          "priceRange": "$$",
+          "image": "https://clinova.example/assets/img/og-image.jpg",
+          "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "120 Wellness Avenue",
+            "addressLocality": "Springfield",
+            "addressRegion": "IL",
+            "postalCode": "62701",
+            "addressCountry": "US"
+          },
+          "openingHours": [
+            "Mo-Fr 07:30-20:00",
+            "Sa 08:00-14:00"
+          ],
+          "medicalSpecialty": [
+            "PrimaryCare",
+            "Dentistry",
+            "Cardiovascular",
+            "Pediatric",
+            "Dermatology",
+            "PhysicalTherapy"
+          ]
+        },
+        {
+          "@type": "WebPage",
+          "url": "https://clinova.example/video-visit.html",
+          "name": "Video Visit Room | Clinova",
+          "description": "Your Clinova video visit: device check, virtual waiting room, video call with chat, file sharing and visit notes.",
+          "isPartOf": {
+            "@id": "https://clinova.example/#clinic"
+          }
+        }
+      ]
+    }
+  </script>
+  <!-- Apply saved mode and colour before paint (prevents a flash). Settings: localStorage "clinova-settings". -->
+  <script>
+    (function() {
+      var r = document.documentElement,
+        s = {};
+      r.classList.remove("no-js");
+      try {
+        s = JSON.parse(localStorage.getItem("clinova-settings")) || {}
+      } catch (e) {}
+      var t = s.theme || r.getAttribute("data-default-theme") || (window.matchMedia && matchMedia("(prefers-color-scheme: dark)").matches ? "dark" : "light");
+      r.setAttribute("data-bs-theme", t);
+      var k = s.skin || r.getAttribute("data-default-skin");
+      if (k) r.setAttribute("data-skin", k);
+      try {
+        var a = JSON.parse(localStorage.getItem("clinova-a11y")) || {};
+        Object.keys(a).forEach(function(n) {
+          if (a[n]) r.classList.add(n === "size" ? "a11y-size-" + a[n] : "a11y-" + n)
+        })
+      } catch (e) {}
+      if (s.brand) {
+        r.style.setProperty("--brand-base", s.brand);
+        r.style.setProperty("--brand-2-base", "color-mix(in srgb," + s.brand + " 45%,#fff)");
+        if (s.onBrand) r.style.setProperty("--on-brand", s.onBrand)
+      }
+      document.addEventListener("error", function(e) {
+        if (e.target.tagName === "IMG") e.target.classList.add("is-broken")
+      }, true);
+    })();
+  </script>
+  <!-- Google Consent Mode v2: everything denied until the visitor chooses in the cookie bar (a saved choice is restored here) -->
+  <script>
+    window.dataLayer = window.dataLayer || [];
+    window.gtag = window.gtag || function() {
+      dataLayer.push(arguments)
+    };
+    (function() {
+      var c = "";
+      try {
+        c = localStorage.getItem("clinova-cookies") || ""
+      } catch (e) {}
+      var g = function(x) {
+        return c === "all" || ("," + c + ",").indexOf("," + x + ",") > -1 ? "granted" : "denied"
+      };
+      gtag("consent", "default", {
+        ad_storage: g("marketing"),
+        ad_user_data: g("marketing"),
+        ad_personalization: g("marketing"),
+        analytics_storage: g("analytics"),
+        functionality_storage: "granted",
+        security_storage: "granted",
+        wait_for_update: 500
+      });
+    })();
+  </script>
+  <link rel="preconnect" href="https://images.unsplash.com/">
+  <!-- Vendor: Bootstrap 5.3.8 (MIT) + Bootstrap Icons 1.13.1 (MIT) -->
+  <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.rtl.min.css">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.subset.min.css">
+  <!-- Template styles -->
+  <link rel="stylesheet" href="assets/css/style.rtl.min.css">
+  <!-- Your own CSS: assets/css/custom.css (empty, loads last; template updates never overwrite it) -->
+  <link rel="stylesheet" href="assets/css/custom.css">
+  <!-- Analytics (Google Analytics 4, Tag Manager, Meta Pixel...): paste the snippet here with type="text/plain" data-consent="analytics"
+       (or data-consent="marketing" for ad pixels). It runs only after the visitor allows that category in the cookie bar.
+       Google tags also receive the Consent Mode v2 signals set above. Example with your own ID:
+  <script type="text/plain" data-consent="analytics" async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+  <script type="text/plain" data-consent="analytics">
+    window.dataLayer = window.dataLayer || [];
+    function gtag() { dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", "G-XXXXXXXXXX");
+  </script>
+  -->
+</head>
+<body class="is-bare">
+  <div class="preloader" aria-hidden="true"><span class="pl-mark"><svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect class="bm-bg" width="36" height="36" rx="11"/><path class="bm-cross" d="M15 9h6v6h6v6h-6v6h-6v-6H9v-6h6z"/><circle class="bm-dot" cx="27.5" cy="8.5" r="3.5"/></svg></span></div>
+  <a class="visually-hidden-focusable skip-link btn btn-brand btn-sm" href="#main">Skip to content</a>
+  <header class="bare-header">
+    <div class="container d-flex align-items-center justify-content-between gap-3">
+      <a class="brand" href="index.html" aria-label="Clinova home">
+        <svg class="brand-mark" viewBox="0 0 36 36" aria-hidden="true"><rect class="bm-bg" width="36" height="36" rx="11"/><path class="bm-cross" d="M15 9h6v6h6v6h-6v6h-6v-6H9v-6h6z"/><circle class="bm-dot" cx="27.5" cy="8.5" r="3.5"/></svg>
+        clinova
+      </a>
+      <div class="d-flex align-items-center gap-2">
+        <button class="icon-btn theme-toggle" type="button" aria-label="Toggle dark mode" data-theme-toggle>
+          <i class="bi bi-moon-stars" aria-hidden="true"></i>
+          <i class="bi bi-sun" aria-hidden="true"></i>
+        </button>
+        <a class="btn btn-outline-ink" href="index.html">
+          <i class="bi bi-arrow-left" aria-hidden="true"></i>
+          Back to site
+        </a>
+      </div>
+    </div>
+  </header>
+  <main id="main" class="bare-main">
+    <!-- Video visit room. Everything here is simulated in the browser (no camera or microphone is requested).
+         Connect your telehealth provider (Doxy.me, Twilio Video, Zoom for Healthcare, Daily...) in assets/js where the comments say "provider". -->
+    <section class="vv" data-vv data-state="check">
+      <div class="container">
+        <div class="vv-top">
+          <div>
+            <span class="vv-kicker">
+              <i class="bi bi-camera-video" aria-hidden="true"></i>
+              Video visit · Today, 10:30 am · 15 min
+            </span>
+            <h1 class="vv-title">Follow-up with Dr. Emily Carter</h1>
+          </div>
+          <nav class="vv-steps" aria-label="Visit steps">
+            <button type="button" data-vv-go="check" aria-pressed="true">
+              <span>1</span>
+              Device check
+            </button>
+            <button type="button" data-vv-go="wait" aria-pressed="false">
+              <span>2</span>
+              Waiting room
+            </button>
+            <button type="button" data-vv-go="call" aria-pressed="false">
+              <span>3</span>
+              Visit
+            </button>
+          </nav>
+        </div>
+        <p class="visually-hidden" data-vv-announce aria-live="polite"></p>
+        <!-- ============ 1. DEVICE CHECK ============ -->
+        <div class="vv-pane" data-vv-pane="check">
+          <div class="row g-4">
+            <div class="col-lg-7">
+              <div class="vv-card">
+                <div class="vv-preview" data-vv-preview>
+                  <img fetchpriority="high" src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=900&amp;h=600&amp;q=80" alt="Your camera preview (simulated)" width="900" height="600">
+                  <span class="vv-badge">
+                    <i class="bi bi-record-circle" aria-hidden="true"></i>
+                    Preview · only you can see this
+                  </span>
+                  <div class="vv-preview-off" aria-hidden="true">
+                    <span>HL</span>
+                    Camera is off
+                  </div>
+                  <div class="vv-preview-bar">
+                    <button class="vv-round" type="button" data-vv-toggle="mic" aria-pressed="false" aria-label="Mute microphone">
+                      <i class="bi bi-mic" aria-hidden="true"></i>
+                      <i class="bi bi-mic-mute" aria-hidden="true"></i>
+                    </button>
+                    <button class="vv-round" type="button" data-vv-toggle="cam" aria-pressed="false" aria-label="Turn camera off">
+                      <i class="bi bi-camera-video" aria-hidden="true"></i>
+                      <i class="bi bi-camera-video-off" aria-hidden="true"></i>
+                    </button>
+                  </div>
+                </div>
+                <div class="row g-3 mt-1">
+                  <div class="col-md-4">
+                    <label class="form-label" for="vvCam">Camera</label>
+                    <select class="form-select" id="vvCam"><option>FaceTime HD Camera</option><option>Logitech C920</option><option>Virtual camera</option></select>
+                  </div>
+                  <div class="col-md-4">
+                    <label class="form-label" for="vvMic">Microphone</label>
+                    <select class="form-select" id="vvMic"><option>Built-in microphone</option><option>AirPods Pro</option><option>Jabra Evolve2 65</option></select>
+                    <div class="vv-meter" data-vv-meter aria-hidden="true">
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                      <i></i>
+                    </div>
+                    <small class="vv-hint">Say something: the bars should move.</small>
+                  </div>
+                  <div class="col-md-4">
+                    <label class="form-label" for="vvSpk">Speaker</label>
+                    <select class="form-select" id="vvSpk"><option>Built-in speakers</option><option>AirPods Pro</option><option>External display</option></select>
+                    <button class="btn btn-soft btn-sm mt-2" type="button" data-vv-sound>
+                      <i class="bi bi-volume-up" aria-hidden="true"></i>
+                      <span>Play test sound</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-5">
+              <div class="vv-card h-100 d-flex flex-column">
+                <h2 class="h5 mb-3">System check</h2>
+                <ul class="vv-checks list-unstyled">
+                  <li class="is-ok" data-vv-check="cam">
+                    <i aria-hidden="true"></i>
+                    <span>
+                      <b>Camera</b>
+                      <small>FaceTime HD Camera · 720p</small>
+                    </span>
+                  </li>
+                  <li class="is-ok" data-vv-check="mic">
+                    <i aria-hidden="true"></i>
+                    <span>
+                      <b>Microphone</b>
+                      <small>Picking up sound</small>
+                    </span>
+                  </li>
+                  <li data-vv-check="spk">
+                    <i aria-hidden="true"></i>
+                    <span>
+                      <b>Speaker</b>
+                      <small>Play the test sound to check</small>
+                    </span>
+                  </li>
+                  <li class="is-run" data-vv-check="net">
+                    <i aria-hidden="true"></i>
+                    <span>
+                      <b>Connection</b>
+                      <small data-vv-net-label>Testing your network…</small>
+                    </span>
+                  </li>
+                </ul>
+                <div class="vv-net" data-vv-net>
+                  <div>
+                    <span>Download</span>
+                    <b data-vv-down>–</b>
+                    <small>Mbps</small>
+                  </div>
+                  <div>
+                    <span>Upload</span>
+                    <b data-vv-up>–</b>
+                    <small>Mbps</small>
+                  </div>
+                  <div>
+                    <span>Latency</span>
+                    <b data-vv-ping>–</b>
+                    <small>ms</small>
+                  </div>
+                </div>
+                <div class="vv-net-bar" aria-hidden="true"><i data-vv-net-bar></i></div>
+                <button class="btn btn-link btn-sm align-self-start px-0" type="button" data-vv-net-run>
+                  <i class="bi bi-arrow-clockwise" aria-hidden="true"></i>
+                  Test again
+                </button>
+                <p class="vv-tip mt-auto">
+                  <i class="bi bi-lightbulb" aria-hidden="true"></i>
+                  Sit facing a window or lamp, use headphones if you can, and close other apps that use video.
+                </p>
+                <button class="btn btn-brand btn-lg w-100" type="button" data-vv-go="wait">
+                  Join the waiting room
+                  <i class="bi bi-arrow-right" aria-hidden="true"></i>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- ============ 2. WAITING ROOM ============ -->
+        <div class="vv-pane" data-vv-pane="wait" hidden>
+          <div class="row g-4">
+            <div class="col-lg-8">
+              <div class="vv-wait">
+                <div class="vv-ring" aria-hidden="true">
+                  <svg viewBox="0 0 120 120"><circle cx="60" cy="60" r="52"/><circle class="vv-ring-val" cx="60" cy="60" r="52" pathLength="100" data-vv-ring/></svg>
+                  <b data-vv-pos>2</b>
+                  <span>in line</span>
+                </div>
+                <div class="vv-wait-body">
+                  <span class="vv-live">
+                    <i aria-hidden="true"></i>
+                    You're in the waiting room
+                  </span>
+                  <h2 class="h3" data-vv-wait-title>Dr. Carter will be with you shortly</h2>
+                  <p class="mb-3" data-vv-wait-text>Dr. Carter is finishing a visit. Please keep this page open: you'll hear a chime when she lets you in.</p>
+                  <dl class="vv-wait-stats">
+                    <div>
+                      <dt>Your place</dt>
+                      <dd><span data-vv-pos-text>2nd</span> in line</dd>
+                    </div>
+                    <div>
+                      <dt>Estimated wait</dt>
+                      <dd><span data-vv-eta>about 4 min</span></dd>
+                    </div>
+                    <div>
+                      <dt>Scheduled</dt>
+                      <dd>10:30 am</dd>
+                    </div>
+                  </dl>
+                  <div class="d-flex flex-wrap gap-2">
+                    <button class="btn btn-brand" type="button" data-vv-go="call" data-vv-join disabled>
+                      <i class="bi bi-camera-video" aria-hidden="true"></i>
+                      Join visit
+                    </button>
+                    <button class="btn btn-outline-ink" type="button" data-vv-skip>Skip the wait (demo)</button>
+                    <button class="btn btn-link" type="button" data-vv-go="check">Check devices again</button>
+                  </div>
+                </div>
+              </div>
+              <h2 class="h5 mt-4 mb-3">While you wait</h2>
+              <div class="row g-3">
+                <div class="col-md-4">
+                  <a class="vv-read" href="blog-single.html">
+                    <img src="https://images.unsplash.com/photo-1581594693702-fbdc51b2763b?auto=format&amp;fit=crop&amp;w=480&amp;h=300&amp;q=80" alt="" width="240" height="150" loading="lazy">
+                    <span class="vv-read-tag">4 min read</span>
+                    <b>Your blood test results, explained in plain English</b>
+                  </a>
+                </div>
+                <div class="col-md-4">
+                  <a class="vv-read" href="blog-single.html">
+                    <img src="https://images.unsplash.com/photo-1471864190281-a93a3070b6de?auto=format&amp;fit=crop&amp;w=480&amp;h=300&amp;q=80" alt="" width="240" height="150" loading="lazy">
+                    <span class="vv-read-tag">3 min read</span>
+                    <b>Thyroid medicine: timing, food and other pills</b>
+                  </a>
+                </div>
+                <div class="col-md-4">
+                  <a class="vv-read" href="blog-single.html">
+                    <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&amp;fit=crop&amp;w=480&amp;h=300&amp;q=80" alt="" width="240" height="150" loading="lazy">
+                    <span class="vv-read-tag">2 min read</span>
+                    <b>How to get the most out of a video visit</b>
+                  </a>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-4">
+              <div class="vv-card vv-doc">
+                <img src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&amp;fit=crop&amp;w=300&amp;h=300&amp;q=80" alt="" width="88" height="88">
+                <h2 class="h5 mb-0">Dr. Emily Carter, MD</h2>
+                <p class="text-muted-2 mb-2">Family Medicine · 14 years</p>
+                <p class="vv-doc-tags">
+                  <span><i class="bi bi-star-fill" aria-hidden="true"></i>4.9 (412)</span>
+                  <span><i class="bi bi-translate" aria-hidden="true"></i>English, Spanish</span>
+                </p>
+                <span class="vv-doc-status">
+                  <i aria-hidden="true"></i>
+                  In another visit
+                </span>
+              </div>
+              <div class="vv-card mt-3">
+                <h2 class="h6 mb-2">Have these ready</h2>
+                <ul class="vv-ready list-unstyled mb-3">
+                  <li>
+                    <i class="bi bi-capsule" aria-hidden="true"></i>
+                    <span>Your medicines or a list of them</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-thermometer-half" aria-hidden="true"></i>
+                    <span>Recent home blood pressure readings</span>
+                  </li>
+                  <li>
+                    <i class="bi bi-file-earmark-medical" aria-hidden="true"></i>
+                    <span>Your <a href="lab-report.html">lab report</a> from Oct 7</span>
+                  </li>
+                </ul>
+                <label class="form-label" for="vvReason">Anything to tell Dr. Carter first?</label>
+                <textarea class="form-control" id="vvReason" rows="3" placeholder="e.g. I still feel tired after lunch"></textarea>
+                <small class="vv-hint">Shared with your doctor when the visit starts.</small>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- ============ 3. IN CALL ============ -->
+        <div class="vv-pane" data-vv-pane="call" hidden>
+          <div class="vv-call" data-vv-call>
+            <div class="vv-stage">
+              <img class="vv-remote" src="https://images.unsplash.com/photo-1559839734-2b71ea197ec2?auto=format&amp;fit=crop&amp;w=1400&amp;h=900&amp;q=80" alt="Dr. Emily Carter on video" width="1400" height="900">
+              <div class="vv-stage-top">
+                <span class="vv-pill">
+                  <i class="vv-rec" aria-hidden="true"></i>
+                  <span data-vv-timer role="timer" aria-label="Call time">00:00</span>
+                </span>
+                <span class="vv-pill"><i class="bi bi-shield-lock" aria-hidden="true"></i>Private room</span>
+                <span class="vv-pill vv-signal" title="Connection: excellent">
+                  <i class="bi bi-reception-4" aria-hidden="true"></i>
+                  HD
+                </span>
+              </div>
+              <span class="vv-name">Dr. Emily Carter</span>
+              <div class="vv-share" data-vv-share-banner hidden><i class="bi bi-display" aria-hidden="true"></i><span>You are sharing your screen (simulated)</span></div>
+              <div class="vv-self" data-vv-self>
+                <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?auto=format&amp;fit=crop&amp;w=360&amp;h=240&amp;q=80" alt="You" width="180" height="120">
+                <div class="vv-self-off" aria-hidden="true">HL</div>
+                <span class="vv-self-mic" aria-hidden="true"><i class="bi bi-mic-mute-fill"></i></span>
+              </div>
+              <div class="vv-ended" data-vv-ended hidden>
+                <i class="bi bi-telephone-x" aria-hidden="true"></i>
+                <h2 class="h4 text-white">Visit ended</h2>
+                <p>Duration <span data-vv-duration>00:00</span>. Your after-visit summary will be ready in the portal within an hour.</p>
+                <div class="vv-stars" role="radiogroup" aria-label="Rate your visit">
+                  <button type="button" role="radio" aria-checked="false" aria-label="1 star" data-vv-star="1"><i class="bi bi-star-fill" aria-hidden="true"></i></button>
+                  <button type="button" role="radio" aria-checked="false" aria-label="2 stars" data-vv-star="2"><i class="bi bi-star-fill" aria-hidden="true"></i></button>
+                  <button type="button" role="radio" aria-checked="false" aria-label="3 stars" data-vv-star="3"><i class="bi bi-star-fill" aria-hidden="true"></i></button>
+                  <button type="button" role="radio" aria-checked="false" aria-label="4 stars" data-vv-star="4"><i class="bi bi-star-fill" aria-hidden="true"></i></button>
+                  <button type="button" role="radio" aria-checked="false" aria-label="5 stars" data-vv-star="5"><i class="bi bi-star-fill" aria-hidden="true"></i></button>
+                </div>
+                <div class="d-flex flex-wrap justify-content-center gap-2 mt-3">
+                  <a class="btn btn-light" href="visit-summary.html">
+                    <i class="bi bi-file-earmark-text" aria-hidden="true"></i>
+                    View visit summary
+                  </a>
+                  <button class="btn btn-outline-light" type="button" data-vv-rejoin>Rejoin</button>
+                </div>
+              </div>
+              <div class="vv-controls" role="toolbar" aria-label="Call controls">
+                <button class="vv-ctl" type="button" data-vv-toggle="mic" aria-pressed="false">
+                  <i class="bi bi-mic" aria-hidden="true"></i>
+                  <i class="bi bi-mic-mute" aria-hidden="true"></i>
+                  <span>Mute</span>
+                </button>
+                <button class="vv-ctl" type="button" data-vv-toggle="cam" aria-pressed="false">
+                  <i class="bi bi-camera-video" aria-hidden="true"></i>
+                  <i class="bi bi-camera-video-off" aria-hidden="true"></i>
+                  <span>Stop video</span>
+                </button>
+                <button class="vv-ctl" type="button" data-vv-toggle="share" aria-pressed="false">
+                  <i class="bi bi-display" aria-hidden="true"></i>
+                  <i class="bi bi-display-fill" aria-hidden="true"></i>
+                  <span>Share</span>
+                </button>
+                <button class="vv-ctl" type="button" data-vv-toggle="panel" aria-pressed="true" aria-controls="vvPanel">
+                  <i class="bi bi-chat-dots" aria-hidden="true"></i>
+                  <i class="bi bi-chat-dots-fill" aria-hidden="true"></i>
+                  <span>Chat</span>
+                </button>
+                <button class="vv-ctl vv-end" type="button" data-vv-end>
+                  <i class="bi bi-telephone-x-fill" aria-hidden="true"></i>
+                  <span>End</span>
+                </button>
+              </div>
+            </div>
+            <aside class="vv-panel" id="vvPanel" aria-label="Chat and visit notes">
+              <div class="vv-tabs" role="tablist" aria-label="Side panel">
+                <button type="button" role="tab" id="vvTabChat" aria-controls="vvChat" aria-selected="true" data-vv-tab>Chat</button>
+                <button type="button" role="tab" id="vvTabNotes" aria-controls="vvNotes" aria-selected="false" tabindex="-1" data-vv-tab>Visit notes</button>
+                <button type="button" role="tab" id="vvTabFiles" aria-controls="vvFiles" aria-selected="false" tabindex="-1" data-vv-tab>Files</button>
+              </div>
+              <div class="vv-tabpane" id="vvChat" role="tabpanel" aria-labelledby="vvTabChat">
+                <ol class="vv-msgs list-unstyled" data-vv-msgs aria-live="polite">
+                  <li class="vv-sys">Dr. Emily Carter joined the visit</li>
+                  <li class="vv-msg">
+                    <b>Dr. Carter</b>
+                    <p>Hi Hannah! Can you hear me okay? Feel free to type here too.</p>
+                    <time>10:31</time>
+                  </li>
+                  <li class="vv-msg is-me">
+                    <b>You</b>
+                    <p>Yes, all good. I uploaded my BP readings.</p>
+                    <time>10:31</time>
+                  </li>
+                  <li class="vv-msg">
+                    <b>Dr. Carter</b>
+                    <p>Perfect, I have them open. They look much better than in April.</p>
+                    <time>10:32</time>
+                  </li>
+                </ol>
+                <form class="vv-send" data-vv-send>
+                  <label class="visually-hidden" for="vvMsg">Message</label>
+                  <input class="form-control" id="vvMsg" type="text" placeholder="Type a message…" autocomplete="off">
+                  <button class="btn btn-brand" type="submit" aria-label="Send message"><i class="bi bi-send" aria-hidden="true"></i></button>
+                </form>
+              </div>
+              <div class="vv-tabpane" id="vvNotes" role="tabpanel" aria-labelledby="vvTabNotes" hidden>
+                <span class="dash-label">From Dr. Carter · live</span>
+                <ul class="vv-notes list-unstyled">
+                  <li>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                    Home BP average 124/79: in target, no change to lisinopril.
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                    Tiredness better since starting iron. Continue for 3 months.
+                  </li>
+                  <li>
+                    <i class="bi bi-check2-circle" aria-hidden="true"></i>
+                    Repeat ferritin and CBC on Nov 17.
+                  </li>
+                </ul>
+                <label class="form-label mt-2" for="vvMyNotes">My private notes</label>
+                <textarea class="form-control" id="vvMyNotes" rows="5" placeholder="Only you can see these notes. They stay in this browser." data-vv-mynotes></textarea>
+              </div>
+              <div class="vv-tabpane" id="vvFiles" role="tabpanel" aria-labelledby="vvTabFiles" hidden>
+                <ul class="vv-files list-unstyled">
+                  <li>
+                    <i class="bi bi-file-earmark-bar-graph" aria-hidden="true"></i>
+                    <span>
+                      <b>BP readings Sep–Oct.pdf</b>
+                      <small>Shared by you · 84 KB</small>
+                    </span>
+                  </li>
+                  <li>
+                    <i class="bi bi-file-earmark-medical" aria-hidden="true"></i>
+                    <span><a href="lab-report.html"><b>Lab report LAB-26-1006</b></a><small>Shared by Dr. Carter</small></span>
+                  </li>
+                  <li>
+                    <i class="bi bi-capsule" aria-hidden="true"></i>
+                    <span><a href="prescription.html"><b>E-prescription RX-48213</b></a><small>Sent to CVS Pharmacy</small></span>
+                  </li>
+                </ul>
+              </div>
+            </aside>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="bare-footer">
+    <div class="container d-flex flex-wrap justify-content-between gap-2">
+      <p>&copy; <span data-year>2026</span> Clinova Medical Clinic</p>
+      <p><a href="privacy.html">Privacy</a> · <a href="terms.html">Terms</a> · <a href="contact.html">Help</a></p>
+    </div>
+  </footer>
+  <button class="to-top" type="button" aria-label="Back to top" data-to-top><i class="bi bi-arrow-up" aria-hidden="true"></i></button>
+  <!-- Search -->
+  <div class="modal fade search-modal" id="searchModal" tabindex="-1" aria-label="Search" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content">
+        <form action="https://netmakers.pl/clinova-wm/rtl/search.html" method="get" role="search">
+          <label class="visually-hidden" for="siteSearch">Search the site</label>
+          <i class="bi bi-search" aria-hidden="true"></i>
+          <input class="form-control" id="siteSearch" name="q" type="search" placeholder="Search doctors, services, articles…" autocomplete="off">
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+        </form>
+        <div class="search-live" data-live-results hidden></div>
+        <p class="visually-hidden" aria-live="polite" data-live-status></p>
+        <div class="search-hints">
+          <span>Popular:</span>
+          <a href="search7818.html?q=dentist">Dentist</a>
+          <a href="searchb321.html?q=blood+test">Blood test</a>
+          <a href="search6729.html?q=pediatrics">Pediatrics</a>
+          <a href="search10d2.html?q=prices">Prices</a>
+        </div>
+      </div>
+    </div>
+  </div>
+  <!-- Accessibility panel: text size, contrast, readable font, link underline, spacing, motion.
+       Choices are kept in localStorage "clinova-a11y" and applied in <head> before the page is drawn. -->
+  <button class="a11y-toggle" type="button" data-bs-toggle="offcanvas" data-bs-target="#a11yPanel" aria-controls="a11yPanel" aria-label="Accessibility options"><i class="bi bi-universal-access" aria-hidden="true"></i></button>
+  <div class="offcanvas offcanvas-start a11y-panel" tabindex="-1" id="a11yPanel" aria-labelledby="a11yTitle">
+    <div class="offcanvas-header">
+      <h2 class="h5 m-0" id="a11yTitle">
+        <i class="bi bi-universal-access-circle" aria-hidden="true"></i>
+        Accessibility
+      </h2>
+      <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Close"></button>
+    </div>
+    <div class="offcanvas-body">
+      <p class="a11y-intro">Adjust the site to suit you. Your choices are remembered on this device.</p>
+      <div class="a11y-group" role="group" aria-labelledby="a11yTextLbl">
+        <span class="a11y-lbl" id="a11yTextLbl">Text size</span>
+        <div class="a11y-size">
+          <button type="button" data-a11y-size="0" aria-pressed="true">A<span class="visually-hidden"> normal</span></button>
+          <button type="button" data-a11y-size="1" aria-pressed="false">A+<span class="visually-hidden"> larger</span></button>
+          <button type="button" data-a11y-size="2" aria-pressed="false">A++<span class="visually-hidden"> largest</span></button>
+        </div>
+      </div>
+      <div class="a11y-opts">
+        <button type="button" data-a11y="contrast" aria-pressed="false">
+          <i class="bi bi-circle-half" aria-hidden="true"></i>
+          <span>High contrast</span>
+        </button>
+        <button type="button" data-a11y="font" aria-pressed="false">
+          <i class="bi bi-fonts" aria-hidden="true"></i>
+          <span>Readable font</span>
+        </button>
+        <button type="button" data-a11y="links" aria-pressed="false">
+          <i class="bi bi-link-45deg" aria-hidden="true"></i>
+          <span>Underline links</span>
+        </button>
+        <button type="button" data-a11y="spacing" aria-pressed="false">
+          <i class="bi bi-text-paragraph" aria-hidden="true"></i>
+          <span>Text spacing</span>
+        </button>
+        <button type="button" data-a11y="motion" aria-pressed="false">
+          <i class="bi bi-pause-circle" aria-hidden="true"></i>
+          <span>Stop animations</span>
+        </button>
+        <button type="button" data-a11y="cursor" aria-pressed="false">
+          <i class="bi bi-cursor" aria-hidden="true"></i>
+          <span>Big cursor</span>
+        </button>
+      </div>
+      <button class="btn btn-outline-ink w-100 mt-3" type="button" data-a11y-reset>
+        <i class="bi bi-arrow-counterclockwise" aria-hidden="true"></i>
+        Reset all
+      </button>
+      <p class="a11y-note">This site aims to meet WCAG 2.2 AA. Something not working for you? <a href="contact.html">Tell us</a>.</p>
+    </div>
+  </div>
+  <!-- Style switcher (demo only). Delete this block and the "Style switcher" part of main.js for your live site. -->
+  <button class="switcher-toggle" type="button" aria-label="Open style switcher" aria-expanded="false" aria-controls="switcher"><i class="bi bi-palette" aria-hidden="true"></i></button>
+  <aside class="switcher" id="switcher" aria-label="Style switcher">
+    <div class="d-flex justify-content-between align-items-center mb-2">
+      <p class="switcher-title">Customise</p>
+      <button class="btn btn-sm btn-outline-ink" type="button" data-reset>Reset</button>
+    </div>
+    <div class="lbl">Colour skin</div>
+    <div class="swatches">
+      <button type="button" data-skin="teal" style="--sw:#0e7c86" aria-label="Teal" title="Teal"></button>
+      <button type="button" data-skin="ocean" style="--sw:#2563eb" aria-label="Ocean" title="Ocean"></button>
+      <button type="button" data-skin="emerald" style="--sw:#0f8a5f" aria-label="Emerald" title="Emerald"></button>
+      <button type="button" data-skin="lavender" style="--sw:#6d4bd8" aria-label="Lavender" title="Lavender"></button>
+      <button type="button" data-skin="rose" style="--sw:#d6336c" aria-label="Rose" title="Rose"></button>
+      <button type="button" data-skin="sage" style="--sw:#4f7d5c" aria-label="Sage" title="Sage"></button>
+      <button type="button" data-skin="coral" style="--sw:#c2410c" aria-label="Coral" title="Coral"></button>
+      <button type="button" data-skin="indigo" style="--sw:#4f46e5" aria-label="Indigo" title="Indigo"></button>
+      <button type="button" data-skin="berry" style="--sw:#a21caf" aria-label="Berry" title="Berry"></button>
+      <button type="button" data-skin="amber" style="--sw:#b45309" aria-label="Amber" title="Amber"></button>
+      <button type="button" data-skin="crimson" style="--sw:#be123c" aria-label="Crimson" title="Crimson"></button>
+    </div>
+    <div class="lbl">Custom brand colour</div>
+    <label class="custom-color" for="brandPicker">
+      <input type="color" id="brandPicker" value="#0e7c86">
+      Pick any colour
+    </label>
+    <div class="lbl">Mode</div>
+    <div class="mode-btns">
+      <button type="button" data-mode="light">
+        <i class="bi bi-sun" aria-hidden="true"></i>
+        Light
+      </button>
+      <button type="button" data-mode="dark">
+        <i class="bi bi-moon-stars" aria-hidden="true"></i>
+        Dark
+      </button>
+    </div>
+    <div class="lbl">Direction</div>
+    <div class="mode-btns">
+      <a href="https://netmakers.pl/clinova-wm/video-visit.html" data-dir-switch>
+        <i class="bi bi-text-left" aria-hidden="true"></i>
+        LTR
+      </a>
+      <a class="active" href="video-visit.html" data-dir-switch>
+        <i class="bi bi-text-right" aria-hidden="true"></i>
+        RTL
+      </a>
+    </div>
+    <a class="btn btn-brand w-100 mt-3" href="https://wrapmarket.com/item/clinova-medical-clinic-healthcare-html-template-WCG6JP357" target="_top" rel="noopener"><i class="bi bi-bag" aria-hidden="true"></i>Buy on Wrapmarket</a>
+  </aside>
+  <!-- Cookie consent with categories. Choice in localStorage "clinova-cookies"; main.js section 12 sends
+       Google Consent Mode v2 updates and runs <script type="text/plain" data-consent="..."> tags once allowed. -->
+  <div class="cookie-bar" role="region" aria-label="Cookie consent" hidden>
+    <i class="bi bi-cookie" aria-hidden="true"></i>
+    <p><strong>We value your privacy.</strong> We use necessary cookies to run this site and, with your consent, analytics and marketing cookies to improve it. <a href="privacy.html">Privacy policy</a></p>
+    <div class="cookie-prefs" hidden>
+      <label class="cookie-cat">
+        <span>
+          <strong>Necessary</strong>
+          <small>Booking, cart and your settings. Always on.</small>
+        </span>
+        <input class="form-check-input" type="checkbox" role="switch" checked disabled aria-label="Necessary cookies, always on">
+      </label>
+      <label class="cookie-cat">
+        <span>
+          <strong>Analytics</strong>
+          <small>Anonymous visit statistics that help us improve.</small>
+        </span>
+        <input class="form-check-input" type="checkbox" role="switch" name="analytics" aria-label="Analytics cookies">
+      </label>
+      <label class="cookie-cat">
+        <span>
+          <strong>Marketing</strong>
+          <small>Ad measurement and embedded third-party services.</small>
+        </span>
+        <input class="form-check-input" type="checkbox" role="switch" name="marketing" aria-label="Marketing cookies">
+      </label>
+    </div>
+    <div class="cookie-actions">
+      <button class="btn btn-link btn-sm cookie-set" type="button" data-cookie-settings aria-expanded="false">Settings</button>
+      <button class="btn btn-sm btn-outline-ink" type="button" data-cookies="necessary">Necessary only</button>
+      <button class="btn btn-sm btn-outline-ink" type="button" data-cookies="save" hidden>Save choices</button>
+      <button class="btn btn-sm btn-brand" type="button" data-cookies="all">Accept all</button>
+    </div>
+  </div>
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js" defer></script>
+  <script src="assets/js/main.min.js" defer></script>
+</body>
+
+<!-- Mirrored from https://netmakers.pl/clinova-wm/rtl/video-visit.html by HTTrack Website Copier/3.x [XR&CO], Sun, 20 Dec 2026 23:25:51 GMT -->
+</html>
